@@ -1,6 +1,5 @@
 import styles from "./navbar.module.css";
-// import { NavLink } from "react-router-dom";
-
+import { NavLink } from "react-router-dom";
 
 export default function Navbar() {
     return (
@@ -8,13 +7,23 @@ export default function Navbar() {
             <section className={styles.navBarSocial}>
                 <div className={styles.navBarSocialLinks}>
                     <a href="https://www.linkedin.com/in/matheus-alves-c" target="_blank">Linkedin</a>
-                    <a href="https://github.com/Matheu55" target="_blank" >Github</a>
+                    <a href="https://github.com/Matheu55" target="_blank">Github</a>
                 </div>
             </section>
             <section className={styles.navBarCars}>
                 <div className={styles.navBarCarsLinks}>
-                    <a href="...">Lancer Evolution</a>
-                    <a href="...">Gol GTI</a>
+                    <NavLink 
+                        to="/Lancer" 
+                        className={({ isActive }) => isActive ? styles.activeLink : ""}
+                    >
+                        Lancer Evolution
+                    </NavLink>
+                    <NavLink 
+                        to="/Gol" 
+                        className={({ isActive }) => isActive ? styles.activeLink : ""}
+                    >
+                        Gol GTI
+                    </NavLink>
                 </div>
             </section>
         </nav>

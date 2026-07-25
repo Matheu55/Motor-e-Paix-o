@@ -1,0 +1,76 @@
+.banner{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-bottom: 50px ;
+    background-color: var(--corSecundaria);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.100);
+}
+
+
+.bannerTitulo {
+    color: var(--corTextoPrimario);
+    text-align: center;
+    padding: 35px;
+}
+
+.bannerTexto{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+  
+    padding-left: 35px;
+    padding-top: 25px;
+    background-color: var(--corSecundaria);    
+
+    
+}
+
+.bannerTexto h2 {
+    font-size: 100px;
+    color: var(--corTextoPrimario);
+    background-color: var(--corSecundaria);
+    
+}
+
+.bannerTexto h4 {
+    font-size: 35px;
+    background-color: var(--corSecundaria);
+    color: var(--corTerciaria);
+}
+
+.bannerTexto h5 {
+    font-size: 20px;
+    color: var(--corTextoPrimario);
+    background-color: var(--corSecundaria);
+}
+
+
+.bannerTexto p {
+    font-size: 20px;
+    background-color: var(--corSecundaria);
+    color: var(--corTextoPrimario);
+    padding-right: 150px;
+    
+}
+
+.bannerImg{
+    width: 1150px;
+    height: 375px;
+    /* max-width: 1150px;
+    max-height: 375px; */
+    background-color: var(--corSecundaria);
+}
+
+
+.carDescriptiondiv{
+    display: flex;
+
+}
+
+
+

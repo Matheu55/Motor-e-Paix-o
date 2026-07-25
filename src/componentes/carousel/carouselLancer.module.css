@@ -18,7 +18,7 @@
     /* background-color: none;  */
     /* font-family: ; */
     font-size: 200px;
-    color: white;
+    color: var(--corTextoPrimario);
     cursor: pointer;
     background: none;   /* remove fundo */
     border: none;  
@@ -44,6 +44,7 @@
     align-content: center;
     border-radius: 30px;
     transition: transform .4s ease, opacity .4s ease;
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.100);
 }
 
 

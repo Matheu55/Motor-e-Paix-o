@@ -1,0 +1,56 @@
+.normal{
+    background-color: var(--corSecundaria);
+    display:flex;
+    gap: 30px;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-bottom: 50px;
+    border-radius: 10px;
+    overflow: hidden;
+
+}
+
+.reverse{
+    background-color: var(--corSecundaria);
+    display:flex;
+    flex-direction:row-reverse;
+    gap: 30px;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-bottom: 50px ;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+
+.normal .reverse {
+    
+    background-color: var(--corSecundaria);
+} 
+
+.sectionText{
+    background-color: var(--corSecundaria);
+    align-items: center;
+    margin: 15px;
+}
+
+.title {
+    background-color: var(--corSecundaria);
+    text-align: center;
+    font-size: 40px;
+
+}
+.text{
+    background-color: var(--corSecundaria);
+    text-align: justify;
+
+    font-size: 25px;
+    line-height: 40px;
+} 
+
+/* .carros{
+
+}  */
+
+

@@ -2,10 +2,10 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 
-import Lancer from './pages/lancer/lancer.jsx'
+import App from './App.jsx'   // importa o App
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Lancer />
+    <App />   
   </StrictMode>,
 )

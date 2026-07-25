@@ -1,9 +1,10 @@
-import Banner from "../../componentes/banner/banner"
-import CarDescription from "../../componentes/cardescription/CarDescription"
+
+import CarDescription from "./cardescription/CarDescription"
 import Carousel from "../../componentes/carousel/carousel"
 import Footer from "../../componentes/footer/footer"
 import Navbar from "../../componentes/navbar/Navbar"
-
+import Banner from "./banner/banner"
+import { carros } from "./data";
 
 
 export default function Lancer() {
@@ -13,7 +14,7 @@ export default function Lancer() {
             <Navbar/>
             <Banner/>
             <CarDescription/>
-            <Carousel/>
+            <Carousel carros={carros} mostrarInfo={true} tema="lancer"/>
             <Footer/>
         </>
     )

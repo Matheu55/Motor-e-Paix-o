@@ -1,0 +1,35 @@
+.container{
+    display: flex;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+
+
+
+.carouselButton {
+    /* background-color: none;  */
+    /* font-family: ; */
+    font-size: 180px;
+    color: var(--corTextoPrimario);
+    cursor: pointer;
+
+    border: none;  
+
+}
+
+.carros{    
+    /* background-color: var(); */
+    max-width: 650px;
+    border-radius: 10px;
+    transition: transform .4s ease, opacity .4s ease;
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.100);
+}
+
+
+
+
+.carros:hover {
+    transform: scale(1.02);
+}
+

@@ -1,5 +1,5 @@
 .bannerTitulo {
-    color: white;
+    color: var(--corTextoPrimario);
     text-align: center;
     padding: 35px;
 }
@@ -34,20 +34,3 @@
     box-shadow: 4px 4px 10px rgba(0,0,0,0.1);
 }
 
-/* .bannerDiv img {
-    flex: 1;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    width: 100%;
-}
-
-
-.bannerImg {
-
-    display: block;
-    margin: 0 auto;
-    padding: 1px;
-    border: solid 10px var(corSecundaria);
-    border-radius: 60px;
-    box-shadow: 4px 4px 10px rgba(0,0,0,0.100);
-} */
