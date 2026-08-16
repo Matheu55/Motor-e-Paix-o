@@ -1,13 +1,13 @@
-import lancer1 from "../../assets/lancer 1.jpg"
-import lancer2 from "../../assets/lancer 2.jpg"
-import lancer3 from "../../assets/lancer 3.jpg"
-import lancer4 from "../../assets/lancer 4.jpg"
-import lancer5 from "../../assets/lancer 5.jpg"
-import lancer6 from "../../assets/lancer 6.jpg"
-import lancer7 from "../../assets/lancer 7.jpg"
-import lancer8 from "../../assets/lancer 8.jpg"
-import lancer9 from "../../assets/lancer 9.jpg"
-import lancer10 from "../../assets/lancer 10.jpg"
+import lancer1 from "../../assets/lancer/lancer 1.jpg"
+import lancer2 from "../../assets/lancer/lancer 2.jpg"
+import lancer3 from "../../assets/lancer/lancer 3.jpg"
+import lancer4 from "../../assets/lancer/lancer 4.jpg"
+import lancer5 from "../../assets/lancer/lancer 5.jpg"
+import lancer6 from "../../assets/lancer/lancer 6.jpg"
+import lancer7 from "../../assets/lancer/lancer 7.jpg"
+import lancer8 from "../../assets/lancer/lancer 8.jpg"
+import lancer9 from "../../assets/lancer/lancer 9.jpg"
+import lancer10 from "../../assets/lancer/lancer 10.jpg"
 
 
 export const carros = [

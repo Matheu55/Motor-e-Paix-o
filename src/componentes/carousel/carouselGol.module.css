@@ -33,3 +33,39 @@
     transform: scale(1.02);
 }
 
+/* Estilização do modal */
+
+.fullScreenModal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 0;
+    border: none;
+}
+
+.fullScreenImage{
+    max-width: 90%;
+    max-height: 90%;
+}
+
+.overlay{
+    background-color: rgba(0, 0, 0, 0.75);
+}
+
+.closeButton{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+}

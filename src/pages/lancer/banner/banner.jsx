@@ -7,9 +7,9 @@ export default function Banner() {
                 <h1 className={styles.bannerTitulo}>Mitsubishi Lancer Evolution X</h1>
             </div>
             <div className={styles.bannerDiv}>
-                <img className={styles.bannerImg} src="../src/assets/lancer-cinza.png" alt="Foto lancer Cinza" />
-                <img className={styles.bannerImg} src="../src/assets/lancer-branco.png" alt="Foto lancer Branco" />
-                <img className={styles.bannerImg} src="../src/assets/lancer-azul.png" alt="Foto lancer Azul" />
+                <img className={styles.bannerImg} src="../src/assets/lancer/lancer-cinza.png" alt="Foto lancer Cinza" />
+                <img className={styles.bannerImg} src="../src/assets/lancer/lancer-branco.png" alt="Foto lancer Branco" />
+                <img className={styles.bannerImg} src="../src/assets/lancer/lancer-azul.png" alt="Foto lancer Azul" />
             </div>
         </>
     )

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Modal from "react-modal";
 import stylesLancer from "./carouselLancer.module.css"
 import stylesGol from "./carouselGol.module.css"
 
@@ -6,9 +7,10 @@ import stylesGol from "./carouselGol.module.css"
 
 export default function Carousel({
     carros,
-    imagens, 
+    imagens,
     mostrarInfo,
-    tema
+    tema,
+    permitirZoom
 }) {
 
     const [indice, setIndice] = useState(0);
@@ -30,6 +32,23 @@ export default function Carousel({
     };
 
 
+    const [modalOpen, setModalOpen] = useState(false);
+    const [imagemSelecionada, setImagemSelecionada] = useState(null);
+
+    const imagemAtual = mostrarInfo
+        ? dados[indice].imagem
+        : dados[indice];
+
+    const openModal = (imagem) => {
+        setImagemSelecionada(imagem);
+        setModalOpen(true);
+    }
+
+    const closeModal = () => {
+        setModalOpen(false);
+        setImagemSelecionada(null)
+    }
+
     return (
         <div className={styles.container}>
 
@@ -40,12 +59,13 @@ export default function Carousel({
                 ❮
 
             </button>
-            
+
             <div className={styles.carouselItem}>
                 <img
                     className={styles.carros}
                     src={mostrarInfo ? dados[indice].imagem : dados[indice]}
                     alt={mostrarInfo ? `Imagem do ${dados[indice].nome}` : "Imagem do Gol"}
+                    onClick={tema === "gol" ? () => openModal(imagemAtual) : undefined}
                 />
 
                 {mostrarInfo && (
@@ -69,6 +89,16 @@ export default function Carousel({
 
             </button>
 
+            <Modal
+                isOpen={modalOpen}
+                onRequestClose={closeModal}
+                contentLabel="Imagem em tela cheia do carro selecionado"
+                className={styles.fullScreenModal}
+                overlayClassName={styles.overlay}
+            >
+                <button onClick={closeModal} className={styles.closeButton}>X</button>
+                <img src={imagemSelecionada} alt="Imagem em tela cheia do carro selecionado" className={styles.fullScreenImage} />
+            </Modal>
         </div>
     )
 

@@ -63,7 +63,10 @@
     text-align: justify;
     padding: 0px 20%;
     font-size: 25px;
-    line-height: 40px;}
+    line-height: 40px;
+}
+
+
 /* @media (max-width: 500px) {
     .carros {
         

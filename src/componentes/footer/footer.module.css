@@ -4,3 +4,11 @@
     background-color: var(--corSecundaria);
     padding: 10px;
 }
+
+.copyright{
+    font-size: 15px;
+    background-color: var(--corSecundaria);
+    padding-left: 40px;
+    padding-bottom: 10px;
+
+}

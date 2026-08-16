@@ -14,7 +14,7 @@ export default function Lancer() {
             <Navbar/>
             <Banner/>
             <CarDescription/>
-            <Carousel carros={carros} mostrarInfo={true} tema="lancer"/>
+            <Carousel carros={carros} mostrarInfo={true} tema="lancer" permitirZoom={false}/>
             <Footer/>
         </>
     )

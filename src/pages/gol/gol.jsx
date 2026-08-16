@@ -1,15 +1,16 @@
-import Navbar from "../../componentes/navbar/Navbar";
-import CarDescription from "./cardescription/CarDescription";
+import Navbar from "../../componentes/navbar/Navbar.jsx";
+import CarDescription from "./cardescription/CarDescription.jsx";
 import styles from "./gol.module.css"
 
-import { carros } from "./data";
+import { carros } from "./data.js";
 import Carousel from "../../componentes/carousel/carousel.jsx";
 import Footer from "../../componentes/footer/footer.jsx";
+import Gallery from "./gallery/gallery.jsx";
 
 
 export default function Gol() {
 
-    const ultimoCarro = carros[4];
+    const ultimoCarro = carros[2];
 
     return (
         <>
@@ -38,38 +39,34 @@ export default function Gol() {
                 <section>
                     <img 
                         className={styles.bannerImg}
-                        src="../src/assets/Modelo Gol.png"
+                        src="../src/assets/gol/bannerGol.png"
                         alt="Carro Gol" />
                 </section>
 
             </div>
-            <>
-                {carros.slice(0, 4).map((carro, index) => (
+            <div className={styles.conteudo}>
+                <section>
+                    {carros.slice(0, 2).map((carro, index) => (
+                        <CarDescription
+                            key={carro.id}
+                            titulo={carro.nome}
+                            descricao={carro.descricao}
+                            conteudo={<Gallery  imagens={carro.imagens}/>}
+                            inverter={index % 2 !== 0}
+                        />
+                    ))}
+                </section>
+                <section className={styles.carDescriptiondiv}>
                     <CarDescription
-                        key={carro.id}
-                        titulo={carro.nome}
-                        descricao={carro.descricao}
-                        conteudo={
-                            <img
-                                className={styles.carros}
-                                src={carro.imagem}
-                                alt={carro.nome}
-                            />
-                        }
-                        inverter={index % 2 !== 0}
+                        key={ultimoCarro.id}    
+                        titulo={ultimoCarro.nome}
+                        descricao={ultimoCarro.descricao}
+                        conteudo={null}
+                        inverter={false}
                     />
-                ))}
-            </>
-            <section className={styles.carDescriptiondiv}>
-                <CarDescription
-                    key={ultimoCarro.id}
-                    titulo={ultimoCarro.nome}
-                    descricao={ultimoCarro.descricao}
-                    conteudo={null}
-                    inverter={false}
-                />
-                <Carousel imagens={ultimoCarro.imagens} mostrarInfo={false} tema="gol" />
-            </section>
+                    <Carousel imagens={ultimoCarro.imagens} mostrarInfo={false} tema="gol" permitirZoom={true}/>
+                </section>
+            </div>
             <Footer />
             
         </>
