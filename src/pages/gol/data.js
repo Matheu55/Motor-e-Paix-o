@@ -18,12 +18,11 @@ import Gol12 from "../../assets/gol/reestilizacao/reestilizacao-06.jpg"
 
 // Segunda Reestilização
 
-// import Gol1 from "../../assets/gol/primeiraGeracao/chaleira-01.jpg"
-// import Gol2 from "../../assets/gol/primeiraGeracao/chaleira-02.jpg"
-// import Gol3 from "../../assets/gol/primeiraGeracao/chaleira-03.jpg"
-// import Gol4 from "../../assets/gol/primeiraGeracao/chaleira-04.png"
-// import Gol5 from "../../assets/gol/primeiraGeracao/chaleira-05.webp"
-// import Gol6 from "../../assets/gol/primeiraGeracao/chaleira-06.webp"
+import Gol13 from "../../assets/gol/segundaReestilizacao/segundaReestilizacao-01.jpg"
+import Gol14 from "../../assets/gol/segundaReestilizacao/segundaReestilizacao-02.jpg"
+import Gol15 from "../../assets/gol/segundaReestilizacao/segundaReestilizacao-03.jpg"
+import Gol16 from "../../assets/gol/segundaReestilizacao/segundaReestilizacao-04.jpg"
+
 
 
 export const carros = [
@@ -42,7 +41,7 @@ export const carros = [
     {
         id: 3,
         nome: "Segunda Reestilização (1991–1996)",
-        imagens: [Gol1, Gol2, Gol3, Gol4, Gol5, Gol6],
+        imagens: [Gol13, Gol14, Gol15, Gol16],
         descricao: 'Em 1991, o Gol recebeu sua segunda grande reestilização, conhecida como “frente chinesa” ou “chinesinho”. A dianteira ganhou faróis e grade mais estreitos, deixando o visual mais moderno, enquanto outras mudanças foram feitas no interior. O GTS e o GTi continuaram na linha, recebendo atualizações. No início dos anos 1990, surgiu o Gol 1000, versão popular com motor 1.0 criada para competir no segmento de carros de baixa cilindrada. Em 1994, foi lançada a série especial Gol Copa. O Gol 1000 continuou sendo produzido até 1996, mesmo após a chegada da segunda geração, o Gol G2 “Bolinha”.'
     }
 ];

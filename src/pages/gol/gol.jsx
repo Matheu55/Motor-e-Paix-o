@@ -1,11 +1,13 @@
-import Navbar from "../../componentes/navbar/Navbar.jsx";
-import CarDescription from "./cardescription/CarDescription.jsx";
 import styles from "./gol.module.css"
 
-import { carros } from "./data.js";
+import Navbar from "../../componentes/navbar/Navbar.jsx";
+import CarDescription from "./cardescription/CarDescription.jsx";
 import Carousel from "../../componentes/carousel/carousel.jsx";
 import Footer from "../../componentes/footer/footer.jsx";
 import Gallery from "./gallery/gallery.jsx";
+
+import { carros } from "./data.js";
+import FotoBannerGol from "../../assets/gol/bannerGol2.png"
 
 
 export default function Gol() {
@@ -39,7 +41,7 @@ export default function Gol() {
                 <section>
                     <img 
                         className={styles.bannerImg}
-                        src="../src/assets/gol/bannerGol.png"
+                        src={FotoBannerGol}
                         alt="Carro Gol" />
                 </section>
 
