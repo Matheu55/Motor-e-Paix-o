@@ -14,3 +14,11 @@
     text-align: justify;
     background-color: var(--corSecundaria);   
 }
+
+
+@media (max-width: 768px) {
+    .carDescriptionText{
+        font-size: 23px;
+    }
+
+}

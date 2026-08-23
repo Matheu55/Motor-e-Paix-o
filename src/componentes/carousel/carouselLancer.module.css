@@ -2,7 +2,7 @@
     display: flex;
     align-items: center;
     padding-bottom: 40px;
-    
+
 }
 
 .carouselItem{
@@ -15,8 +15,6 @@
 
 
 .carouselButton {
-    /* background-color: none;  */
-    /* font-family: ; */
     font-size: 200px;
     color: var(--corTextoPrimario);
     cursor: pointer;
@@ -48,8 +46,6 @@
 }
 
 
-
-
 .carros:hover {
     transform: scale(1.02);
 }
@@ -67,8 +63,21 @@
 }
 
 
-/* @media (max-width: 500px) {
-    .carros {
+@media (max-width: 768px) {
+    .carouselButton{
+        font-size: 50px;
+    }
+    .carouselTitle{
+        font-size: 25px;
+    }
+    .carouselText{
+        font-size: 20px;
+        padding: 0px 5%;
+        letter-spacing: -1px;
+        line-height: 1.1;
         
     }
-} */
+    .carros:hover {
+        transform: none;
+    }
+} 
