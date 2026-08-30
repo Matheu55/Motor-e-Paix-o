@@ -1,6 +1,6 @@
 import styles from "./gol.module.css"
 
-import Navbar from "../../componentes/navbar/Navbar.jsx";
+
 import CarDescription from "./cardescription/CarDescription.jsx";
 import Carousel from "../../componentes/carousel/carousel.jsx";
 import Footer from "../../componentes/footer/footer.jsx";
@@ -8,6 +8,7 @@ import Gallery from "./gallery/gallery.jsx";
 
 import { carros } from "./data.js";
 import FotoBannerGol from "../../assets/gol/bannerGol2.png"
+import Navbar from "../../componentes/navbar/navbar";
 
 
 export default function Gol() {
@@ -39,7 +40,7 @@ export default function Gol() {
                     </p>
                 </section>
                 <section>
-                    <img 
+                    <img
                         className={styles.bannerImg}
                         src={FotoBannerGol}
                         alt="Carro Gol" />
@@ -53,24 +54,24 @@ export default function Gol() {
                             key={carro.id}
                             titulo={carro.nome}
                             descricao={carro.descricao}
-                            conteudo={<Gallery  imagens={carro.imagens}/>}
+                            conteudo={<Gallery imagens={carro.imagens} />}
                             inverter={index % 2 !== 0}
                         />
                     ))}
                 </section>
                 <section className={styles.carDescriptiondiv}>
                     <CarDescription
-                        key={ultimoCarro.id}    
+                        key={ultimoCarro.id}
                         titulo={ultimoCarro.nome}
                         descricao={ultimoCarro.descricao}
                         conteudo={null}
                         inverter={false}
                     />
-                    <Carousel imagens={ultimoCarro.imagens} mostrarInfo={false} tema="gol" permitirZoom={true}/>
+                    <Carousel imagens={ultimoCarro.imagens} mostrarInfo={false} tema="gol" permitirZoom={true} />
                 </section>
             </div>
             <Footer />
-            
+
         </>
     )
 
