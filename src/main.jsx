@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client'
 import Modal from "react-modal";
 
 import './index.css'
-import App from './App.jsx'
+import App from './app.jsx'
 
 Modal.setAppElement("#root");
 
