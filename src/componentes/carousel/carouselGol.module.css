@@ -3,31 +3,19 @@
     align-items: center;
     padding-bottom: 40px;
 }
-
-
-
-
 .carouselButton {
-    /* background-color: none;  */
-    /* font-family: ; */
     font-size: 180px;
     color: var(--corTextoPrimario);
     cursor: pointer;
-
     border: none;  
-
 }
 
 .carros{    
-    /* background-color: var(); */
     max-width: 650px;
     border-radius: 10px;
     transition: transform .4s ease, opacity .4s ease;
     box-shadow: 4px 4px 10px rgba(0,0,0,0.100);
 }
-
-
-
 
 .carros:hover {
     transform: scale(1.02);
@@ -68,4 +56,33 @@
     color: white;
     font-size: 45px;
     cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+
+    .container {
+        padding-bottom: 25px;
+        gap: 5px;
+    }
+
+    .carouselButton {
+        font-size: 40px;
+    }
+
+    .carros {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .fullScreenImage {
+        max-width: 95%;
+        max-height: 85%;
+    }
+
+    .closeButton {
+        top: 40px;
+        right: 20px;
+        font-size: 35px;
+    }
 }

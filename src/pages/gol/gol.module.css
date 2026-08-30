@@ -12,7 +12,6 @@
     box-shadow: 4px 4px 10px rgba(0,0,0,0.100);
 }
 
-
 .bannerTitulo {
     color: var(--corTextoPrimario);
     text-align: center;
@@ -22,20 +21,17 @@
 .bannerTexto{
     display: flex;
     gap: 10px;
-    flex-direction: column;
-  
+    flex-direction: column; 
     padding-left: 35px;
     padding-top: 25px;
     background-color: var(--corSecundaria);    
-
-    
+   
 }
 
 .bannerTexto h2 {
     font-size: 100px;
     color: var(--corTextoPrimario);
-    background-color: var(--corSecundaria);
-    
+    background-color: var(--corSecundaria); 
 }
 
 .bannerTexto h4 {
@@ -55,8 +51,7 @@
     font-size: 20px;
     background-color: var(--corSecundaria);
     color: var(--corTextoPrimario);
-    padding-right: 150px;
-    
+    padding-right: 150px;  
 }
 
 .bannerImg{
@@ -75,8 +70,48 @@
 }
 
 .conteudo section{
-    
     padding: 15px;
-    
 }
 
+
+@media (max-width: 768px) {
+    .banner{
+        flex-wrap: wrap;
+        flex-direction: column-reverse;
+    }
+    .bannerImg {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+    .bannerTexto{
+        padding-left: 25px;
+        padding-top: 0px;
+        padding-bottom: 25px;
+        background-color: var(--corSecundaria);    
+    
+    }
+    .bannerTexto h2{
+        font-size: 70px;
+    }
+    .bannerTexto h4{
+        font-size: 25px;
+    }
+    .bannerTexto h5{
+        font-size: 15px;
+    }
+    .bannerTexto p {
+        font-size: 20px;
+        background-color: var(--corSecundaria);
+        color: var(--corTextoPrimario);
+        padding-right: 25px;  
+        text-align: justify;
+    }
+    
+    .conteudo section{
+        flex-wrap: wrap;
+    }
+
+
+}
