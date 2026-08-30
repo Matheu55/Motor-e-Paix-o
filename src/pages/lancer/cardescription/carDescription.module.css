@@ -13,6 +13,7 @@
     font-size: 32PX;
     text-align: justify;
     background-color: var(--corSecundaria);   
+    color: var(--corTexto);
 }
 
 

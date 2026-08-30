@@ -9,9 +9,8 @@
 :root {
     --corSecundaria: rgba(30, 34, 46);
     --corTerciaria: rgba(91, 95, 114);
-
     --corTextoPrimario: white;
-    /* --corTextoSecundario: ; */
+    --corTexto: white; 
 
 }
 

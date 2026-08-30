@@ -32,12 +32,14 @@
     background-color: var(--corSecundaria);
     align-items: center;
     margin: 15px;
+    color: var(--corTexto);
 }
 
 .title {
     background-color: var(--corSecundaria);
     text-align: center;
     font-size: 40px;
+    color: var(--corTexto);
 
 }
 .text{
@@ -45,6 +47,7 @@
     text-align: justify;
     font-size: 25px;
     line-height: 40px;
+    color: var(--corTexto);
 } 
 
 /* .carros{
