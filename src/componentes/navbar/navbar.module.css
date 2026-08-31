@@ -3,6 +3,7 @@
     justify-content: space-between;
     background-color: var(--corSecundaria);
     padding: 35px;
+    font-family: var(--fontTitulo);
 }
 
 .navBar a {

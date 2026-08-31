@@ -54,6 +54,7 @@
     text-align: center;
     font-size: 40px;
     color: var(--corTexto);
+    font-family: var(--fontTitulo);
 }
 
 .carouselText{
@@ -62,6 +63,7 @@
     font-size: 25px;
     line-height: 40px;
     color: var(--corTexto);
+    font-family: var(--fontTexto);
 }
 
 

@@ -16,6 +16,7 @@
     color: var(--corTextoPrimario);
     text-align: center;
     padding: 35px;
+    font-family: var(--fontTitulo);
 }
 
 .bannerTexto{
@@ -38,12 +39,14 @@
     font-size: 35px;
     background-color: var(--corSecundaria);
     color: var(--corTerciaria);
+    font-family: var(--fontTitulo);
 }
 
 .bannerTexto h5 {
     font-size: 20px;
     color: var(--corTextoPrimario);
     background-color: var(--corSecundaria);
+    font-family: var(--fontTitulo);
 }
 
 
@@ -52,6 +55,7 @@
     background-color: var(--corSecundaria);
     color: var(--corTextoPrimario);
     padding-right: 150px;  
+    font-family: var(--fontTexto);
 }
 
 .bannerImg{

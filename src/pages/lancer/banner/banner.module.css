@@ -2,6 +2,7 @@
     color: var(--corTextoPrimario);
     text-align: center;
     padding: 35px;
+    font-family: var(--fontTitulo);
 }
 .bannerDiv {
   display: flex;

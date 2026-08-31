@@ -3,6 +3,7 @@
     font-size: 30px;
     background-color: var(--corSecundaria);
     padding: 10px;
+    font-family: var(--fontTitulo);
 }
 
 .copyright{
@@ -10,6 +11,7 @@
     background-color: var(--corSecundaria);
     padding-left: 40px;
     padding-bottom: 10px;
+    font-family: var(--fontTitulo);
 
 }
 

@@ -14,6 +14,8 @@
     text-align: justify;
     background-color: var(--corSecundaria);   
     color: var(--corTexto);
+    font-family: var(--fontTexto);
+    
 }
 
 
