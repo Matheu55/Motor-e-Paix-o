@@ -1,7 +1,7 @@
 import styles from "./gol.module.css"
 
 
-import CarDescription from "./cardescription/carDescription.jsx";
+import CarDescription from "./cardescription/CarDescription.jsx";
 import Carousel from "../../componentes/carousel/carousel.jsx";
 import Footer from "../../componentes/footer/footer.jsx";
 import Gallery from "./gallery/gallery.jsx";
