@@ -1,18 +1,27 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Motor e Paixão
 
-Currently, two official plugins are available:
+## 📌 Sobre o Projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O **Motor e Paixão** foi criado para unir duas das minhas maiores paixões: o universo automotivo e o desenvolvimento front-end. O objetivo principal do site é apresentar a trajetória detalhada de dois carros lendários, destacando suas versões marcantes e fases ao longo dos anos, enquanto coloca em prática conceitos modernos de desenvolvimento web.
 
-## React Compiler
+---
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## ⚙️ Funcionalidades e Recursos
 
-Note: This will impact Vite dev & build performances.
+-  **História Detalhada:** Informações organizadas sobre as fases e gerações do Lancer e do Gol Quadrado.
+-  **Galeria Interativa:** Exibição dinâmica de imagens com recursos de visualização em modal.
+-  **Carrossel de Fotos:** Navegação intuitiva entre os modelos e versões.
+-  **Arquitetura Modular:** Componentização reutilizável construída em React.
+-  **Layout Responsivo:** Experiência otimizada para desktops, tablets e smartphones.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tecnologias Utilizadas
+
+- **[React]:** Biblioteca principal para construção da interface de usuário.
+- **[JavaScript (ES6+)]:** Lógica de manipulação de estados e dinamismo do site.
+- **[CSS3]:** Estilização personalizada, Flexbox, Grid e Media Queries para responsividade.
+- **[Vercel]:** Hospedagem e deploy contínuo da aplicação.
+
+---
