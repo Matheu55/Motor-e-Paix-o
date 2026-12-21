@@ -1,17 +1,30 @@
 .container{
     display: flex;
     align-items: center;
+    width: 100%;         
     padding-bottom: 40px;
 }
+
+.carouselItem{
+    flex: 1;              
+    min-width: 650px;  
+    display: flex;
+    justify-content: center;
+}
+
 .carouselButton {
     font-size: 180px;
     color: var(--corTextoPrimario);
     cursor: pointer;
-    border: none;  
+    border: none;
 }
 
-.carros{    
-    max-width: 650px;
+.carros{
+    width: 100%;
+    max-width: none;          
+    max-height: 75vh;         
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
     border-radius: 10px;
     transition: transform .4s ease, opacity .4s ease;
     box-shadow: 4px 4px 10px rgba(0,0,0,0.100);
@@ -58,12 +71,15 @@
     cursor: pointer;
 }
 
-
 @media (max-width: 768px) {
 
     .container {
         padding-bottom: 25px;
         gap: 5px;
+    }
+
+    .carouselItem {
+        min-width: 0;
     }
 
     .carouselButton {
@@ -72,7 +88,7 @@
 
     .carros {
         width: 100%;
-        max-width: 400px;
+        max-width: none;
     }
 
     .fullScreenImage {

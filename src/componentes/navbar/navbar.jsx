@@ -14,13 +14,11 @@ export default function Navbar() {
                 <div className={styles.navBarCarsLinks}>
                     <NavLink 
                         to="/Lancer" 
-                        className={({ isActive }) => isActive ? styles.activeLink : ""}
                     >
                         Lancer Evolution
                     </NavLink>
                     <NavLink 
                         to="/Gol" 
-                        className={({ isActive }) => isActive ? styles.activeLink : ""}
                     >
                         Gol GTI
                     </NavLink>

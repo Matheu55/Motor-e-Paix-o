@@ -61,8 +61,6 @@
 .bannerImg{
     width: 1150px;
     height: 375px;
-    /* max-width: 1150px;
-    max-height: 375px; */
     background-color: var(--corSecundaria);
     object-fit: cover;
     filter: brightness(.9);
@@ -79,6 +77,14 @@
 
 
 @media (max-width: 768px) {
+
+    .bannerTitulo{
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 1700px) {
+
     .banner{
         flex-wrap: wrap;
         flex-direction: column-reverse;
@@ -112,10 +118,11 @@
         padding-right: 25px;  
         text-align: justify;
     }
-    
+
+
+
     .conteudo section{
         flex-wrap: wrap;
+
     }
-
-
 }

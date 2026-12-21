@@ -31,4 +31,8 @@
         flex-direction: column;
     }
 
+    .bannerTitulo{
+        font-size: 25px;
+    }
+
 }

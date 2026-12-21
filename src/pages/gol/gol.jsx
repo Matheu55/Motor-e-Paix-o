@@ -67,7 +67,7 @@ export default function Gol() {
                         conteudo={null}
                         inverter={false}
                     />
-                    <Carousel imagens={ultimoCarro.imagens} mostrarInfo={false} tema="gol" permitirZoom={true} />
+                    <Carousel imagens={ultimoCarro.imagens} mostrarInfo={false} tema="gol"/>
                 </section>
             </div>
             <Footer />

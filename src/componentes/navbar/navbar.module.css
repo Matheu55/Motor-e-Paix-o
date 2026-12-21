@@ -35,17 +35,19 @@
 
 
 
-@media (max-width: 720px) {
+@media (max-width: 1000px) {
     .navBar {
         padding-bottom: 100px;
+        
     }
     .navBar a {
         font-size: 20px;
         text-align: center;
+        font-size: 30px;
 
     }
-
     .navBarSocial{
         display: none;
     }
+
 }

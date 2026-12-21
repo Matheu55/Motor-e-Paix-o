@@ -10,7 +10,6 @@ export default function Carousel({
     imagens,
     mostrarInfo,
     tema,
-    permitirZoom
 }) {
 
     const [indice, setIndice] = useState(0);

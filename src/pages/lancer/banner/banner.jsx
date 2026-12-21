@@ -7,7 +7,7 @@ import LancerAzul from "../../../assets/lancer/lancer-azul.png";
 export default function Banner() {
     return(
         <>
-            <div className={styles.banner}>
+            <div>
                 <h1 className={styles.bannerTitulo}>Mitsubishi Lancer Evolution X</h1>
             </div>
             <div className={styles.bannerDiv}>
